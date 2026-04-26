@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Muhamad Zaenal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, #1e3a8a, #06b6d4);
+        }
+
+        .foto {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .foto:hover {
+            transform: scale(1.1);
+        }
+
+        nav {
+            background: #020617;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #38bdf8;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #020617;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <!-- GANTI foto.jpg DENGAN NAMA FOTO KAMU -->
+    <img src="foto.jpg" alt="Foto Saya" class="foto">
+
+    <h1>Muhamad Zaenal Mutakin</h1>
+    <p>mahasiswa | Web Developer Pemula | Content Creator</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#biodata">Biodata</a>
+    <a href="#skill">Skill</a>
+    <a href="#project">Project</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="tentang">
+    <div class="container">
+        <div class="card">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah seorang mahasiswa dari universitas citra buana indonesia CBI yang memiliki minat besar di bidang teknologi dan dunia digital. Saya sedang belajar menjadi seorang web developer dan content creator.</p>
+            <p>Saya suka membuat website sederhana dan konten kreatif yang menarik untuk media sosial.</p>
+        </div>
+    </div>
+</section>
+
+<section id="biodata">
+    <div class="container">
+        <div class="card">
+            <h2>Biodata</h2>
+            <ul>
+                <li><b>Nama:</b> Muhamad Zaenal Mutakin</li>
+                <li><b>TTL:</b> Sukabumi, 07 Februari 1998</li>
+                <li><b>Jenis Kelamin:</b> Laki-laki</li>
+                <li><b>Alamat:</b> Sukabumi, Jawa Barat</li>
+                <li><b>Status:</b> Mahasiswa</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="skill">
+    <div class="container">
+        <div class="card">
+            <h2>Skill</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript (Dasar)</li>
+                <li>Editing Video</li>
+                <li>Content Creator</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="project">
+    <div class="container">
+        <div class="card">
+            <h2>Project</h2>
+            <p><b>Website Biodata:</b> Membuat website biodata sederhana.</p>
+            <p><b>Landing Page:</b> Membuat halaman promosi produk.</p>
+            <p><b>Konten Video:</b> Membuat video kreatif untuk media sosial.</p>
+        </div>
+    </div>
+</section>
+
+<section id="kontak">
+    <div class="container">
+        <div class="card">
+            <h2>Kontak</h2>
+            <p>Email: zaenalm995@gmail.com</p>
+            <p>Tiktok:  @myachange</p>
+            <p>No HP: 08156169975</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 M Zaenal</p>
+</footer>
+
+</body>
+</html>
